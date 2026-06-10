@@ -1,0 +1,6 @@
+{
+  "name": "Fried Rice & Noodles Shop",
+  "description": "A mobile-friendly food ordering website for a village fried rice and noodles shop, featuring quick WhatsApp ordering, Cash on Delivery support, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
